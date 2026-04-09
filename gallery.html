@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — Levif Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header compact-header">
+    <a href="index.html" class="brand"><span class="brand-mark">✦</span><span><strong>Levif Atelier</strong><small>Caricature & Illustration</small></span></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    <nav class="site-nav">
+      <a href="gallery.html" class="active">Galerie</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">À propos</a>
+      <a href="commission.html">Commande</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <p class="eyebrow">Galerie</p>
+      <h1>Une lecture visuelle de ton univers.</h1>
+      <p class="lead max-copy">Cette page est faite pour exposer des séries, des portraits, des caricatures et des pièces plus rares sans noyer le visiteur.</p>
+    </section>
+
+    <section class="section filters-row">
+      <button class="filter-chip is-active">Tout</button>
+      <button class="filter-chip">Caricatures</button>
+      <button class="filter-chip">Illustrations</button>
+      <button class="filter-chip">Originaux</button>
+      <button class="filter-chip">Prints</button>
+    </section>
+
+    <section class="section masonry-grid">
+      <article class="masonry-item tall"><div><span>Collection</span><h3>Figures nerveuses</h3></div></article>
+      <article class="masonry-item"><div><span>Caricature</span><h3>Personnalité amplifiée</h3></div></article>
+      <article class="masonry-item wide"><div><span>Illustration</span><h3>Mouvement et texture</h3></div></article>
+      <article class="masonry-item"><div><span>Print</span><h3>Édition signée</h3></div></article>
+      <article class="masonry-item tall"><div><span>Original</span><h3>Encre sur papier</h3></div></article>
+      <article class="masonry-item"><div><span>Série</span><h3>Regards décalés</h3></div></article>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><strong>Levif Atelier</strong><p>Exposition visuelle des œuvres et collections.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

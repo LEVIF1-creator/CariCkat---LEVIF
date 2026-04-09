@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commande personnalisée — Levif Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header compact-header">
+    <a href="index.html" class="brand"><span class="brand-mark">✦</span><span><strong>Levif Atelier</strong><small>Caricature & Illustration</small></span></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    <nav class="site-nav">
+      <a href="gallery.html">Galerie</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">À propos</a>
+      <a href="commission.html" class="active">Commande</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <p class="eyebrow">Commande personnalisée</p>
+      <h1>Une page prévue pour récolter des demandes propres.</h1>
+    </section>
+
+    <section class="section form-shell">
+      <form class="commission-form">
+        <div class="form-row">
+          <label>
+            Nom
+            <input type="text" placeholder="Ton nom" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="ton@email.com" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Type de demande
+            <select>
+              <option>Caricature</option>
+              <option>Illustration</option>
+              <option>Portrait personnalisé</option>
+              <option>Projet spécial</option>
+            </select>
+          </label>
+          <label>
+            Budget estimé
+            <select>
+              <option>Moins de 100 €</option>
+              <option>100 € à 300 €</option>
+              <option>300 € à 700 €</option>
+              <option>700 € et plus</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          Décris ton projet
+          <textarea rows="7" placeholder="Explique le style, le sujet, le format souhaité, la deadline éventuelle..."></textarea>
+        </label>
+
+        <button type="submit" class="btn">Envoyer la demande</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div><strong>Levif Atelier</strong><p>Commandes personnalisées et demandes sur mesure.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
